@@ -1,0 +1,105 @@
+# Project Report
+
+##  Landing Page UI
+
+
+
+## 1. Introduction
+
+This project is a responsive course landing page developed using HTML and CSS. It is designed to present course information in a structured and visually appealing manner, focusing on user engagement and clarity.
+
+
+
+## 2. Objective
+
+The objectives of this project are:
+
+* To design a modern and responsive web interface
+* To implement layout techniques using CSS
+* To understand responsive design using media queries
+* To create a structured UI for course promotion
+
+
+
+## 3. Technologies Used
+
+* HTML: Used for structuring the content
+* CSS: Used for styling and layout design
+* Flexbox: Used for alignment and spacing
+* Media Queries: Used for responsive design
+* Remix Icons: Used for icon integration
+
+
+
+## 4. Methodology
+
+The project is implemented in the following steps:
+
+1. Designing the layout structure using HTML
+2. Styling the layout using CSS
+3. Applying Flexbox for alignment and spacing
+4. Implementing responsive design using media queries
+5. Enhancing UI using fonts, colors, and visual effects
+
+
+## 5. Implementation Details
+
+
+### 5.1 Navigation Bar
+
+The navigation bar includes branding, menu items, and icons. It adapts to smaller screens by hiding the main menu and showing a compact layout.
+
+
+
+### 5.2 Hero Section
+
+The hero section highlights the course title, features, and pricing. It uses a two-column layout for content and visuals.
+
+
+
+### 5.3 Course Information Card
+
+Displays course details such as language, certification, schedule, and content count in a structured format.
+
+
+
+### 5.4 Styling
+
+CSS variables are used for color consistency. Custom fonts are applied for typography. Visual effects such as blur and background clipping enhance design quality.
+
+
+
+### 5.5 Responsiveness
+
+Media queries ensure that the layout adapts to different screen sizes, making the application usable on both desktop and mobile devices.
+
+
+
+## 6. Features
+
+* Responsive navigation system
+* Structured course presentation
+* Pricing and feature highlights
+* Visual hierarchy using typography
+* Responsive design implementation
+
+
+
+## 7. Challenges Faced
+
+* Managing responsive layouts across devices
+* Maintaining consistent spacing and alignment
+* Implementing visually appealing typography
+* Structuring content for clarity
+
+
+## 8. Conclusion
+
+The project demonstrates the implementation of responsive web design principles using HTML and CSS. It provides practical experience in layout design, styling, and creating structured user interfaces.
+
+
+
+
+## 9. Submission Details
+
+The project includes source code, screenshots, README file, and this report as part of the internship submission.
